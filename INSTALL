@@ -1,0 +1,24 @@
+Prerequisites
+-------------
+- NVIDIA GPU with CUDA Toolkit 11.x installed (nvcc on PATH)
+- libpng development files (libpng-dev on Ubuntu/Debian: apt install libpng-dev)
+- A C++ compiler (g++)
+
+No other libraries are required. cuFFT, cuBLAS, NPP and Thrust are all
+part of the CUDA Toolkit. The program reads data/Lena.png, which is
+included in this repository under data/.
+
+Build
+-----
+  make clean build
+
+Run
+---
+  ./run.sh
+  # or directly:
+  ./bin/capstone data/Lena.png output
+
+The program writes output/gray.pgm, output/filtered.pgm,
+output/blurred.pgm and output/results.csv, and prints a summary
+(including timings) to stdout. run.sh also saves that summary to
+output.txt.

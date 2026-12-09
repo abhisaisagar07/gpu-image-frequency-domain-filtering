@@ -1,0 +1,10 @@
+Loaded data/Lena.png: 1666 x 1250 (2082500 pixels)
+Input stats (CPU): mean=101.970 stddev=56.180 min=0.0 max=255.0
+GPU: NVIDIA L4, compute capability 8.9
+cuFFT: forward=0.384 ms, low-pass (radius 156.2)=0.022 ms, inverse=0.178 ms
+Thrust (filtered image): min=-12.9 max=283.0 median=92.4 pixels>128=597460 (sort+count 1.334 ms)
+cuBLAS: ||original||=168007.1 ||filtered||=167343.8 dot(orig, filt)=28003946496.0 (0.635 ms)
+NPP box blur (5x5): 96.044 ms
+Mean absolute difference (cuFFT low-pass vs NPP box blur): 2.864
+Wrote output/gray.pgm, output/filtered.pgm, output/blurred.pgm and output/results.csv
+Capstone pipeline finished successfully.
